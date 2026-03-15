@@ -1,0 +1,59 @@
+### Python 相关 ###
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+### 虚拟环境 (非常重要！) ###
+venv/
+env/
+ENV/
+.venv/
+.env/
+
+### 机器学习/AI 模型与数据 (防止上传超大文件) ###
+*.pth
+*.h5
+*.ckpt
+*.model
+*.weights
+*.pt
+# 如果有大型数据集文件夹，也可以写在这里，例如：
+# data/
+
+### VS Code 相关 ###
+.vscode/
+*.code-workspace
+.history/
+
+### 环境变量与密钥 (保护隐私) ###
+.env
+.venv
+env.local
+.secret
+.secrets
+
+### 日志文件 ###
+*.log
+
+### 操作系统临时文件 ###
+.DS_Store
+Thumbs.db
+
+*.zip

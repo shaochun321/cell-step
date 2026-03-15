@@ -1,0 +1,38 @@
+[
+  {
+    "tension_k": 14.0,
+    "pressure_k": 700.0,
+    "radial_bands": 3,
+    "local_pressure_k": 70.0,
+    "shell_curvature_k": 40.0,
+    "band_interface_k": 16.0,
+    "outer_stiffness_scale": 1.4,
+    "inner_damping_scale": 1.6,
+    "outer_shear_scale": 1.5,
+    "band_damping_c": 4.0,
+    "mean_score": 3.3374543183210315,
+    "max_score": 3.535122581318328,
+    "counts": [
+      40,
+      60
+    ],
+    "per_count": [
+      {
+        "num_cells": 40,
+        "sag_ratio": 0.0,
+        "volume_ratio": 0.3908680760598072,
+        "shape_deviation": 0.19539054593772548,
+        "near_sphere_score": 3.535122581318328,
+        "effective_radial_bands": 3
+      },
+      {
+        "num_cells": 60,
+        "sag_ratio": 0.0,
+        "volume_ratio": 0.47045280114045157,
+        "shape_deviation": 0.18146540397795655,
+        "near_sphere_score": 3.139786055323735,
+        "effective_radial_bands": 3
+      }
+    ]
+  }
+]

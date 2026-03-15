@@ -1,0 +1,60 @@
+{
+  "experiment": "gravity",
+  "num_cells": 100,
+  "tissue_enabled": true,
+  "foam_tissue_enabled": true,
+  "packing_fraction": 0.68,
+  "target_radius": 0.02153561071635122,
+  "target_volume": 4.1836966358973735e-05,
+  "final_metrics": {
+    "sag_ratio": 0.9025938177203384,
+    "volume_ratio": 0.08984142966797946,
+    "shape_deviation": 0.26276895007444573,
+    "kinetic_energy": 0.5172383790685956,
+    "com_z": 0.0020977016229407415,
+    "mean_radius": 0.015527045287527921,
+    "radius_cv": 0.36445374585807955,
+    "asphericity": 0.5575535839938496,
+    "floor_contact_ratio": 0.97,
+    "target_radius": 0.02153561071635122,
+    "target_volume": 4.1836966358973735e-05,
+    "hull_volume": 3.7586928706613615e-06
+  },
+  "near_sphere_score": 8.820990186083877,
+  "surface_cell_ratio": 0.63,
+  "num_edges": 947,
+  "current_volume": 3.7586928706613615e-06,
+  "pressure_delta_ratio": 0.15,
+  "tissue_config": {
+    "tension_k": 18.0,
+    "pressure_k": 900.0,
+    "radial_bands": 4,
+    "local_pressure_k": 90.0,
+    "shell_curvature_k": 55.0,
+    "shell_radial_k": 65.0,
+    "bulk_radial_k": 14.0,
+    "band_interface_k": 24.0
+  },
+  "tissue_reference": {
+    "effective_radial_bands": 4,
+    "radial_band_counts": [
+      1,
+      13,
+      33,
+      53
+    ],
+    "radial_band_mean_rest_radius": [
+      0.002496089983553257,
+      0.008481032444395378,
+      0.01356739170859657,
+      0.018304650987964206
+    ],
+    "radial_band_bounds": [
+      0.0,
+      0.005184582573957802,
+      0.010369165147915605,
+      0.015553747721873408,
+      0.02073833029583121
+    ]
+  }
+}

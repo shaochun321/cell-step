@@ -1,0 +1,2 @@
+num_cells,target_radius,target_volume,radial_bands,sag_ratio,volume_ratio,shape_deviation,radius_cv,asphericity,near_sphere_score,tissue_enabled,foam_tissue_enabled
+100,0.02153561071635122,4.1836966358973735e-05,4,0.9023830452078427,0.09286174830334129,0.26127959090999137,0.3646948049679405,0.5523509814549954,8.783135126261811,True,True

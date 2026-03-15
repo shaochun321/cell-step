@@ -1,0 +1,12 @@
+{
+    "symbols": {},
+    "grammar": [
+        "[SYM_STRUCT_2e72] ==(导致)==> [REL_能量 (+10)]"
+    ],
+    "q_table": {
+        "SYM_STRUCT_2e72": 9.990234375
+    },
+    "topological_map": {
+        "SYM_STRUCT_2e72": 10
+    }
+}

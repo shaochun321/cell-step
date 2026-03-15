@@ -1,0 +1,857 @@
+[
+  {
+    "time": 0.0,
+    "stimulus_mode": null,
+    "stimulus_active": false,
+    "transition_state": "baseline",
+    "magnitude_channel": 0.65,
+    "static_channel": 0.3744,
+    "translation_channel": 0.0,
+    "rotation_channel": 0.0,
+    "onset_channel": 0.0,
+    "recovery_channel": 0.0,
+    "direction_channels": {
+      "x_pos": 0.0,
+      "x_neg": 0.0,
+      "y_pos": 0.0,
+      "y_neg": 0.0,
+      "z_pos": 0.0,
+      "z_neg": 0.0
+    },
+    "shell_responses": [
+      {
+        "shell": "shell_0_reference",
+        "response": 0.307008,
+        "role": "stable baseline / relative stillness"
+      },
+      {
+        "shell": "shell_1_translation",
+        "response": 0.0,
+        "role": "dipole-like translation readout"
+      },
+      {
+        "shell": "shell_2_rotation",
+        "response": 0.0,
+        "role": "quadrupole-like rotation readout"
+      },
+      {
+        "shell": "shell_3_transition",
+        "response": 0.0,
+        "role": "onset / recovery event readout"
+      }
+    ],
+    "readout_class": "static",
+    "readout_confidence": 0.48,
+    "channel_margin": 0.3744
+  },
+  {
+    "time": 0.01,
+    "stimulus_mode": null,
+    "stimulus_active": false,
+    "transition_state": "baseline",
+    "magnitude_channel": 0.930322688886392,
+    "static_channel": 0.08020763700537864,
+    "translation_channel": 0.6256863527142502,
+    "rotation_channel": 0.12466887761351261,
+    "onset_channel": 0.440507082535759,
+    "recovery_channel": 0.0,
+    "direction_channels": {
+      "x_pos": 0.09440357750238405,
+      "x_neg": 0.0,
+      "y_pos": 0.48447269516318353,
+      "y_neg": 0.0,
+      "z_pos": 0.3845225405212725,
+      "z_neg": 0.0
+    },
+    "shell_responses": [
+      {
+        "shell": "shell_0_reference",
+        "response": 0.06577026234441048,
+        "role": "stable baseline / relative stillness"
+      },
+      {
+        "shell": "shell_1_translation",
+        "response": 0.6256863527142502,
+        "role": "dipole-like translation readout"
+      },
+      {
+        "shell": "shell_2_rotation",
+        "response": 0.12466887761351261,
+        "role": "quadrupole-like rotation readout"
+      },
+      {
+        "shell": "shell_3_transition",
+        "response": 0.440507082535759,
+        "role": "onset / recovery event readout"
+      }
+    ],
+    "readout_class": "translation",
+    "readout_confidence": 0.6256863527142502,
+    "channel_margin": 0.5010174751007376
+  },
+  {
+    "time": 0.02,
+    "stimulus_mode": null,
+    "stimulus_active": false,
+    "transition_state": "baseline",
+    "magnitude_channel": 0.6821849766243332,
+    "static_channel": 0.34041404378793316,
+    "translation_channel": 0.07479945868579933,
+    "rotation_channel": 0.013944297924806585,
+    "onset_channel": 0.0,
+    "recovery_channel": 0.0,
+    "direction_channels": {
+      "x_pos": 0.00656519875819079,
+      "x_neg": 0.0,
+      "y_pos": 0.05377732303274491,
+      "y_neg": 0.0,
+      "z_pos": 0.05157379870036583,
+      "z_neg": 0.0
+    },
+    "shell_responses": [
+      {
+        "shell": "shell_0_reference",
+        "response": 0.2791395159061052,
+        "role": "stable baseline / relative stillness"
+      },
+      {
+        "shell": "shell_1_translation",
+        "response": 0.07479945868579933,
+        "role": "dipole-like translation readout"
+      },
+      {
+        "shell": "shell_2_rotation",
+        "response": 0.013944297924806585,
+        "role": "quadrupole-like rotation readout"
+      },
+      {
+        "shell": "shell_3_transition",
+        "response": 0.0,
+        "role": "onset / recovery event readout"
+      }
+    ],
+    "readout_class": "static",
+    "readout_confidence": 0.4576491249749325,
+    "channel_margin": 0.2656145851021338
+  },
+  {
+    "time": 0.03,
+    "stimulus_mode": null,
+    "stimulus_active": false,
+    "transition_state": "baseline",
+    "magnitude_channel": 0.7732958550658061,
+    "static_channel": 0.2446739314067058,
+    "translation_channel": 0.25529359980670147,
+    "rotation_channel": 0.06862122297144209,
+    "onset_channel": 0.14317423755088612,
+    "recovery_channel": 0.0,
+    "direction_channels": {
+      "x_pos": 0.0015727818726554337,
+      "x_neg": 0.0,
+      "y_pos": 0.16758831780460703,
+      "y_neg": 0.0,
+      "z_pos": 0.19257856629144202,
+      "z_neg": 0.0
+    },
+    "shell_responses": [
+      {
+        "shell": "shell_0_reference",
+        "response": 0.20063262375349875,
+        "role": "stable baseline / relative stillness"
+      },
+      {
+        "shell": "shell_1_translation",
+        "response": 0.25529359980670147,
+        "role": "dipole-like translation readout"
+      },
+      {
+        "shell": "shell_2_rotation",
+        "response": 0.06862122297144209,
+        "role": "quadrupole-like rotation readout"
+      },
+      {
+        "shell": "shell_3_transition",
+        "response": 0.14317423755088612,
+        "role": "onset / recovery event readout"
+      }
+    ],
+    "readout_class": "translation",
+    "readout_confidence": 0.25529359980670147,
+    "channel_margin": 0.1866723768352594
+  },
+  {
+    "time": 0.04,
+    "stimulus_mode": null,
+    "stimulus_active": false,
+    "transition_state": "baseline",
+    "magnitude_channel": 0.6652568230334195,
+    "static_channel": 0.3578172629513293,
+    "translation_channel": 0.01973832551229251,
+    "rotation_channel": 0.02313053338606704,
+    "onset_channel": 0.0,
+    "recovery_channel": 0.0,
+    "direction_channels": {
+      "x_pos": 0.0,
+      "x_neg": 0.00040773411248047414,
+      "y_pos": 0.015681503859816415,
+      "y_neg": 0.0,
+      "z_pos": 0.01699840475786021,
+      "z_neg": 0.0
+    },
+    "shell_responses": [
+      {
+        "shell": "shell_0_reference",
+        "response": 0.29341015562009004,
+        "role": "stable baseline / relative stillness"
+      },
+      {
+        "shell": "shell_1_translation",
+        "response": 0.01973832551229251,
+        "role": "dipole-like translation readout"
+      },
+      {
+        "shell": "shell_2_rotation",
+        "response": 0.02313053338606704,
+        "role": "quadrupole-like rotation readout"
+      },
+      {
+        "shell": "shell_3_transition",
+        "response": 0.0,
+        "role": "onset / recovery event readout"
+      }
+    ],
+    "readout_class": "static",
+    "readout_confidence": 0.468799524465131,
+    "channel_margin": 0.3346867295652623
+  },
+  {
+    "time": 0.05,
+    "stimulus_mode": null,
+    "stimulus_active": false,
+    "transition_state": "baseline",
+    "magnitude_channel": 0.6677615634015851,
+    "static_channel": 0.31042546731348103,
+    "translation_channel": 0.14558165098447085,
+    "rotation_channel": 0.018791595371766674,
+    "onset_channel": 0.07053608852048315,
+    "recovery_channel": 0.0,
+    "direction_channels": {
+      "x_pos": 0.01075136303378933,
+      "x_neg": 0.0,
+      "y_pos": 0.12412479792357879,
+      "y_neg": 0.0,
+      "z_pos": 0.07530909531199192,
+      "z_neg": 0.0
+    },
+    "shell_responses": [
+      {
+        "shell": "shell_0_reference",
+        "response": 0.25454888319705443,
+        "role": "stable baseline / relative stillness"
+      },
+      {
+        "shell": "shell_1_translation",
+        "response": 0.14558165098447085,
+        "role": "dipole-like translation readout"
+      },
+      {
+        "shell": "shell_2_rotation",
+        "response": 0.018791595371766674,
+        "role": "quadrupole-like rotation readout"
+      },
+      {
+        "shell": "shell_3_transition",
+        "response": 0.07053608852048315,
+        "role": "onset / recovery event readout"
+      }
+    ],
+    "readout_class": "static",
+    "readout_confidence": 0.43763637372590114,
+    "channel_margin": 0.16484381632901018
+  },
+  {
+    "time": 0.06,
+    "stimulus_mode": null,
+    "stimulus_active": false,
+    "transition_state": "baseline",
+    "magnitude_channel": 0.6822788750236113,
+    "static_channel": 0.3393223406225807,
+    "translation_channel": 0.018105558514077868,
+    "rotation_channel": 0.07088770242146306,
+    "onset_channel": 0.0,
+    "recovery_channel": 0.0,
+    "direction_channels": {
+      "x_pos": 0.014695250359261764,
+      "x_neg": 0.0,
+      "y_pos": 0.053910339188808186,
+      "y_neg": 0.0,
+      "z_pos": 0.04362099609156317,
+      "z_neg": 0.0
+    },
+    "shell_responses": [
+      {
+        "shell": "shell_0_reference",
+        "response": 0.2782443193105162,
+        "role": "stable baseline / relative stillness"
+      },
+      {
+        "shell": "shell_1_translation",
+        "response": 0.018105558514077868,
+        "role": "dipole-like translation readout"
+      },
+      {
+        "shell": "shell_2_rotation",
+        "response": 0.07088770242146306,
+        "role": "quadrupole-like rotation readout"
+      },
+      {
+        "shell": "shell_3_transition",
+        "response": 0.0,
+        "role": "onset / recovery event readout"
+      }
+    ],
+    "readout_class": "static",
+    "readout_confidence": 0.456311416564664,
+    "channel_margin": 0.2684346382011177
+  },
+  {
+    "time": 0.07,
+    "stimulus_mode": null,
+    "stimulus_active": false,
+    "transition_state": "baseline",
+    "magnitude_channel": 0.6699017743445286,
+    "static_channel": 0.35193322238570435,
+    "translation_channel": 0.0027912056072903636,
+    "rotation_channel": 0.05284234854946058,
+    "onset_channel": 0.0,
+    "recovery_channel": 0.0,
+    "direction_channels": {
+      "x_pos": 0.0033548185191003355,
+      "x_neg": 0.0,
+      "y_pos": 0.03945271465490656,
+      "y_neg": 0.0,
+      "z_pos": 0.0349934608074866,
+      "z_neg": 0.0
+    },
+    "shell_responses": [
+      {
+        "shell": "shell_0_reference",
+        "response": 0.2885852423562775,
+        "role": "stable baseline / relative stillness"
+      },
+      {
+        "shell": "shell_1_translation",
+        "response": 0.0027912056072903636,
+        "role": "dipole-like translation readout"
+      },
+      {
+        "shell": "shell_2_rotation",
+        "response": 0.05284234854946058,
+        "role": "quadrupole-like rotation readout"
+      },
+      {
+        "shell": "shell_3_transition",
+        "response": 0.0,
+        "role": "onset / recovery event readout"
+      }
+    ],
+    "readout_class": "static",
+    "readout_confidence": 0.4643184879744016,
+    "channel_margin": 0.2990908738362438
+  },
+  {
+    "time": 0.08,
+    "stimulus_mode": null,
+    "stimulus_active": false,
+    "transition_state": "baseline",
+    "magnitude_channel": 0.6688363385981924,
+    "static_channel": 0.3526287060256329,
+    "translation_channel": 0.04652068860607193,
+    "rotation_channel": 0.006196793856693334,
+    "onset_channel": 0.0,
+    "recovery_channel": 0.0,
+    "direction_channels": {
+      "x_pos": 0.0,
+      "x_neg": 0.00481855041488796,
+      "y_pos": 0.03460405985316382,
+      "y_neg": 0.0,
+      "z_pos": 0.030716690608868506,
+      "z_neg": 0.0
+    },
+    "shell_responses": [
+      {
+        "shell": "shell_0_reference",
+        "response": 0.289155538941019,
+        "role": "stable baseline / relative stillness"
+      },
+      {
+        "shell": "shell_1_translation",
+        "response": 0.04652068860607193,
+        "role": "dipole-like translation readout"
+      },
+      {
+        "shell": "shell_2_rotation",
+        "response": 0.006196793856693334,
+        "role": "quadrupole-like rotation readout"
+      },
+      {
+        "shell": "shell_3_transition",
+        "response": 0.0,
+        "role": "onset / recovery event readout"
+      }
+    ],
+    "readout_class": "static",
+    "readout_confidence": 0.4645076485591434,
+    "channel_margin": 0.30610801741956095
+  },
+  {
+    "time": 0.09,
+    "stimulus_mode": null,
+    "stimulus_active": false,
+    "transition_state": "baseline",
+    "magnitude_channel": 0.6333866213681062,
+    "static_channel": 0.35908810624066506,
+    "translation_channel": 0.03056382612391359,
+    "rotation_channel": 0.003938358244466821,
+    "onset_channel": 0.0,
+    "recovery_channel": 0.0,
+    "direction_channels": {
+      "x_pos": 0.0,
+      "x_neg": 0.016796120394779266,
+      "y_pos": 0.008180166060679108,
+      "y_neg": 0.0,
+      "z_pos": 0.0241893094204158,
+      "z_neg": 0.0
+    },
+    "shell_responses": [
+      {
+        "shell": "shell_0_reference",
+        "response": 0.29445224711734536,
+        "role": "stable baseline / relative stillness"
+      },
+      {
+        "shell": "shell_1_translation",
+        "response": 0.03056382612391359,
+        "role": "dipole-like translation readout"
+      },
+      {
+        "shell": "shell_2_rotation",
+        "response": 0.003938358244466821,
+        "role": "quadrupole-like rotation readout"
+      },
+      {
+        "shell": "shell_3_transition",
+        "response": 0.0,
+        "role": "onset / recovery event readout"
+      }
+    ],
+    "readout_class": "static",
+    "readout_confidence": 0.46843862890892257,
+    "channel_margin": 0.3285242801167515
+  },
+  {
+    "time": 0.1,
+    "stimulus_mode": null,
+    "stimulus_active": false,
+    "transition_state": "baseline",
+    "magnitude_channel": 0.5839260382128824,
+    "static_channel": 0.3594841600991537,
+    "translation_channel": 0.02827958068686319,
+    "rotation_channel": 0.003837261187189443,
+    "onset_channel": 0.0,
+    "recovery_channel": 0.0,
+    "direction_channels": {
+      "x_pos": 0.0,
+      "x_neg": 0.002183460406268261,
+      "y_pos": 0.02712535555878248,
+      "y_neg": 0.0,
+      "z_pos": 0.007693001383640384,
+      "z_neg": 0.0
+    },
+    "shell_responses": [
+      {
+        "shell": "shell_0_reference",
+        "response": 0.294777011281306,
+        "role": "stable baseline / relative stillness"
+      },
+      {
+        "shell": "shell_1_translation",
+        "response": 0.02827958068686319,
+        "role": "dipole-like translation readout"
+      },
+      {
+        "shell": "shell_2_rotation",
+        "response": 0.003837261187189443,
+        "role": "quadrupole-like rotation readout"
+      },
+      {
+        "shell": "shell_3_transition",
+        "response": 0.0,
+        "role": "onset / recovery event readout"
+      }
+    ],
+    "readout_class": "static",
+    "readout_confidence": 0.468381438723519,
+    "channel_margin": 0.3312045794122905
+  },
+  {
+    "time": 0.11,
+    "stimulus_mode": null,
+    "stimulus_active": false,
+    "transition_state": "baseline",
+    "magnitude_channel": 0.6027304164871051,
+    "static_channel": 0.35798889765332587,
+    "translation_channel": 0.028775255817610312,
+    "rotation_channel": 0.00589635609345164,
+    "onset_channel": 0.0014422034760550207,
+    "recovery_channel": 0.0,
+    "direction_channels": {
+      "x_pos": 0.0,
+      "x_neg": 0.013816541338585925,
+      "y_pos": 0.007591227948652424,
+      "y_neg": 0.0,
+      "z_pos": 0.024072635731046586,
+      "z_neg": 0.0
+    },
+    "shell_responses": [
+      {
+        "shell": "shell_0_reference",
+        "response": 0.2935508960757272,
+        "role": "stable baseline / relative stillness"
+      },
+      {
+        "shell": "shell_1_translation",
+        "response": 0.028775255817610312,
+        "role": "dipole-like translation readout"
+      },
+      {
+        "shell": "shell_2_rotation",
+        "response": 0.00589635609345164,
+        "role": "quadrupole-like rotation readout"
+      },
+      {
+        "shell": "shell_3_transition",
+        "response": 0.0014422034760550207,
+        "role": "onset / recovery event readout"
+      }
+    ],
+    "readout_class": "static",
+    "readout_confidence": 0.4670695559274458,
+    "channel_margin": 0.32921364183571555
+  },
+  {
+    "time": 0.12,
+    "stimulus_mode": null,
+    "stimulus_active": false,
+    "transition_state": "baseline",
+    "magnitude_channel": 0.6249376822275137,
+    "static_channel": 0.3573282686452011,
+    "translation_channel": 0.02604493190963329,
+    "rotation_channel": 0.00889027746126854,
+    "onset_channel": 0.00014897255487852126,
+    "recovery_channel": 0.0,
+    "direction_channels": {
+      "x_pos": 0.0014343700174799356,
+      "x_neg": 0.0,
+      "y_pos": 0.002392430813747253,
+      "y_neg": 0.0,
+      "z_pos": 0.0258951218501057,
+      "z_neg": 0.0
+    },
+    "shell_responses": [
+      {
+        "shell": "shell_0_reference",
+        "response": 0.2930091802890649,
+        "role": "stable baseline / relative stillness"
+      },
+      {
+        "shell": "shell_1_translation",
+        "response": 0.02604493190963329,
+        "role": "dipole-like translation readout"
+      },
+      {
+        "shell": "shell_2_rotation",
+        "response": 0.00889027746126854,
+        "role": "quadrupole-like rotation readout"
+      },
+      {
+        "shell": "shell_3_transition",
+        "response": 0.00014897255487852126,
+        "role": "onset / recovery event readout"
+      }
+    ],
+    "readout_class": "static",
+    "readout_confidence": 0.46628510162770115,
+    "channel_margin": 0.3312833367355678
+  },
+  {
+    "time": 0.13,
+    "stimulus_mode": null,
+    "stimulus_active": false,
+    "transition_state": "baseline",
+    "magnitude_channel": 0.6646357901009143,
+    "static_channel": 0.3543791164266427,
+    "translation_channel": 0.03032201159427965,
+    "rotation_channel": 0.010830054704547757,
+    "onset_channel": 0.0035226495998793997,
+    "recovery_channel": 0.0,
+    "direction_channels": {
+      "x_pos": 0.00010486667248596089,
+      "x_neg": 0.0,
+      "y_pos": 0.021541534067614426,
+      "y_neg": 0.0,
+      "z_pos": 0.02133953373713771,
+      "z_neg": 0.0
+    },
+    "shell_responses": [
+      {
+        "shell": "shell_0_reference",
+        "response": 0.290590875469847,
+        "role": "stable baseline / relative stillness"
+      },
+      {
+        "shell": "shell_1_translation",
+        "response": 0.03032201159427965,
+        "role": "dipole-like translation readout"
+      },
+      {
+        "shell": "shell_2_rotation",
+        "response": 0.010830054704547757,
+        "role": "quadrupole-like rotation readout"
+      },
+      {
+        "shell": "shell_3_transition",
+        "response": 0.0035226495998793997,
+        "role": "onset / recovery event readout"
+      }
+    ],
+    "readout_class": "static",
+    "readout_confidence": 0.46398217204208614,
+    "channel_margin": 0.32405710483236305
+  },
+  {
+    "time": 0.14,
+    "stimulus_mode": null,
+    "stimulus_active": false,
+    "transition_state": "baseline",
+    "magnitude_channel": 0.5781435787765441,
+    "static_channel": 0.35569412482199825,
+    "translation_channel": 0.026531791729368488,
+    "rotation_channel": 0.009475857236144901,
+    "onset_channel": 0.0,
+    "recovery_channel": 0.0,
+    "direction_channels": {
+      "x_pos": 0.0005072026609382713,
+      "x_neg": 0.0,
+      "y_pos": 0.019900978321185307,
+      "y_neg": 0.0,
+      "z_pos": 0.01753937797332151,
+      "z_neg": 0.0
+    },
+    "shell_responses": [
+      {
+        "shell": "shell_0_reference",
+        "response": 0.29166918235403855,
+        "role": "stable baseline / relative stillness"
+      },
+      {
+        "shell": "shell_1_translation",
+        "response": 0.026531791729368488,
+        "role": "dipole-like translation readout"
+      },
+      {
+        "shell": "shell_2_rotation",
+        "response": 0.009475857236144901,
+        "role": "quadrupole-like rotation readout"
+      },
+      {
+        "shell": "shell_3_transition",
+        "response": 0.0,
+        "role": "onset / recovery event readout"
+      }
+    ],
+    "readout_class": "static",
+    "readout_confidence": 0.4644444858413637,
+    "channel_margin": 0.32916233309262977
+  },
+  {
+    "time": 0.15,
+    "stimulus_mode": null,
+    "stimulus_active": false,
+    "transition_state": "baseline",
+    "magnitude_channel": 0.6236550639146204,
+    "static_channel": 0.35465552366129643,
+    "translation_channel": 0.027454482375671555,
+    "rotation_channel": 0.009537632917835964,
+    "onset_channel": 0.0005571318278569236,
+    "recovery_channel": 0.0,
+    "direction_channels": {
+      "x_pos": 0.0,
+      "x_neg": 0.008197618435641782,
+      "y_pos": 0.01921113337168433,
+      "y_neg": 0.0,
+      "z_pos": 0.01781796871349377,
+      "z_neg": 0.0
+    },
+    "shell_responses": [
+      {
+        "shell": "shell_0_reference",
+        "response": 0.2908175294022631,
+        "role": "stable baseline / relative stillness"
+      },
+      {
+        "shell": "shell_1_translation",
+        "response": 0.027454482375671555,
+        "role": "dipole-like translation readout"
+      },
+      {
+        "shell": "shell_2_rotation",
+        "response": 0.009537632917835964,
+        "role": "quadrupole-like rotation readout"
+      },
+      {
+        "shell": "shell_3_transition",
+        "response": 0.0005571318278569236,
+        "role": "onset / recovery event readout"
+      }
+    ],
+    "readout_class": "static",
+    "readout_confidence": 0.4633467074978399,
+    "channel_margin": 0.3272010412856249
+  },
+  {
+    "time": 0.16,
+    "stimulus_mode": null,
+    "stimulus_active": false,
+    "transition_state": "baseline",
+    "magnitude_channel": 0.6302918955566132,
+    "static_channel": 0.353638089320269,
+    "translation_channel": 0.030035004686573337,
+    "rotation_channel": 0.007781077693254341,
+    "onset_channel": 0.0004666412930327234,
+    "recovery_channel": 0.0,
+    "direction_channels": {
+      "x_pos": 0.0,
+      "x_neg": 0.011409734465571156,
+      "y_pos": 0.010066004055382011,
+      "y_neg": 0.0,
+      "z_pos": 0.025895849634732456,
+      "z_neg": 0.0
+    },
+    "shell_responses": [
+      {
+        "shell": "shell_0_reference",
+        "response": 0.2899832332426206,
+        "role": "stable baseline / relative stillness"
+      },
+      {
+        "shell": "shell_1_translation",
+        "response": 0.030035004686573337,
+        "role": "dipole-like translation readout"
+      },
+      {
+        "shell": "shell_2_rotation",
+        "response": 0.007781077693254341,
+        "role": "quadrupole-like rotation readout"
+      },
+      {
+        "shell": "shell_3_transition",
+        "response": 0.0004666412930327234,
+        "role": "onset / recovery event readout"
+      }
+    ],
+    "readout_class": "static",
+    "readout_confidence": 0.4622380980460469,
+    "channel_margin": 0.3236030846336957
+  },
+  {
+    "time": 0.17,
+    "stimulus_mode": null,
+    "stimulus_active": false,
+    "transition_state": "baseline",
+    "magnitude_channel": 0.6057298105577397,
+    "static_channel": 0.3516070199895723,
+    "translation_channel": 0.0340614185089132,
+    "rotation_channel": 0.007148447046745579,
+    "onset_channel": 0.0019252940123609093,
+    "recovery_channel": 0.0,
+    "direction_channels": {
+      "x_pos": 0.0,
+      "x_neg": 0.008410576928233372,
+      "y_pos": 0.016938838513359946,
+      "y_neg": 0.0,
+      "z_pos": 0.02832875176198057,
+      "z_neg": 0.0
+    },
+    "shell_responses": [
+      {
+        "shell": "shell_0_reference",
+        "response": 0.28831775639144924,
+        "role": "stable baseline / relative stillness"
+      },
+      {
+        "shell": "shell_1_translation",
+        "response": 0.0340614185089132,
+        "role": "dipole-like translation readout"
+      },
+      {
+        "shell": "shell_2_rotation",
+        "response": 0.007148447046745579,
+        "role": "quadrupole-like rotation readout"
+      },
+      {
+        "shell": "shell_3_transition",
+        "response": 0.0019252940123609093,
+        "role": "onset / recovery event readout"
+      }
+    ],
+    "readout_class": "static",
+    "readout_confidence": 0.46044197867621417,
+    "channel_margin": 0.3175456014806591
+  },
+  {
+    "time": 0.18,
+    "stimulus_mode": null,
+    "stimulus_active": false,
+    "transition_state": "baseline",
+    "magnitude_channel": 0.5551844970550529,
+    "static_channel": 0.3504762270069932,
+    "translation_channel": 0.03625871269019631,
+    "rotation_channel": 0.005863701616732187,
+    "onset_channel": 0.0005185923144167253,
+    "recovery_channel": 0.0,
+    "direction_channels": {
+      "x_pos": 0.0,
+      "x_neg": 0.009699848965864975,
+      "y_pos": 0.011716564982677254,
+      "y_neg": 0.0,
+      "z_pos": 0.03291396787074315,
+      "z_neg": 0.0
+    },
+    "shell_responses": [
+      {
+        "shell": "shell_0_reference",
+        "response": 0.2873905061457344,
+        "role": "stable baseline / relative stillness"
+      },
+      {
+        "shell": "shell_1_translation",
+        "response": 0.03625871269019631,
+        "role": "dipole-like translation readout"
+      },
+      {
+        "shell": "shell_2_rotation",
+        "response": 0.005863701616732187,
+        "role": "quadrupole-like rotation readout"
+      },
+      {
+        "shell": "shell_3_transition",
+        "response": 0.0005185923144167253,
+        "role": "onset / recovery event readout"
+      }
+    ],
+    "readout_class": "static",
+    "readout_confidence": 0.45920983526403825,
+    "channel_margin": 0.3142175143167969
+  }
+]

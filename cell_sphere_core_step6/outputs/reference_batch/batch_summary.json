@@ -1,0 +1,16 @@
+[
+  {
+    "num_cells": 100,
+    "target_radius": 0.02153561071635122,
+    "target_volume": 4.1836966358973735e-05,
+    "radial_bands": 4,
+    "sag_ratio": 0.9023830452078427,
+    "volume_ratio": 0.09286174830334129,
+    "shape_deviation": 0.26127959090999137,
+    "radius_cv": 0.3646948049679405,
+    "asphericity": 0.5523509814549954,
+    "near_sphere_score": 8.783135126261811,
+    "tissue_enabled": true,
+    "foam_tissue_enabled": true
+  }
+]

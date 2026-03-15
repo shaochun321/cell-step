@@ -1,0 +1,24 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.5, pytest-9.0.2, pluggy-1.6.0
+rootdir: /tmp/step13_work
+configfile: pyproject.toml
+plugins: json-report-1.5.0, cov-7.0.0, asyncio-1.3.0, ddtrace-4.4.0, metadata-3.1.1, anyio-4.12.1, Faker-40.1.2
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collected 21 items
+
+tests/test_batch.py .                                                    [  4%]
+tests/test_build.py .                                                    [  9%]
+tests/test_calibration.py .                                              [ 14%]
+tests/test_gravity.py .                                                  [ 19%]
+tests/test_local_volume_proxy.py .                                       [ 23%]
+tests/test_material_profiles.py .                                        [ 28%]
+tests/test_radial_bands.py .                                             [ 33%]
+tests/test_reference.py .                                                [ 38%]
+tests/test_static_settle.py .                                            [ 42%]
+tests/test_step10_settling.py ..                                         [ 52%]
+tests/test_step11_settle_controller.py ...                               [ 66%]
+tests/test_step12_homeostasis.py ...                                     [ 80%]
+tests/test_step13_neural_ready.py ...                                    [ 95%]
+tests/test_tissue.py .                                                   [100%]
+
+============================= 21 passed in 27.56s ==============================

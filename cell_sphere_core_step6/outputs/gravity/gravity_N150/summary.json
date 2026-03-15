@@ -1,0 +1,16 @@
+{
+  "experiment": "gravity",
+  "num_cells": 150,
+  "tissue_enabled": true,
+  "final_metrics": {
+    "sag_ratio": 0.09419926684824595,
+    "volume_ratio": 0.9997908311920235,
+    "shape_deviation": 0.18951928962740816,
+    "kinetic_energy": 17.324641083754393,
+    "com_z": 0.07246405865214033
+  },
+  "surface_cell_ratio": 0.24666666666666667,
+  "num_edges": 707,
+  "current_volume": 0.001433035423718747,
+  "pressure_delta_ratio": 0.00020916880797652222
+}

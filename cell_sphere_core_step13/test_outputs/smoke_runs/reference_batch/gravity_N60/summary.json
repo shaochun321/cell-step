@@ -1,0 +1,92 @@
+{
+  "experiment": "gravity",
+  "num_cells": 60,
+  "tissue_enabled": true,
+  "foam_tissue_enabled": true,
+  "packing_fraction": 0.68,
+  "target_radius": 0.018163837545393025,
+  "target_volume": 2.5102179815384243e-05,
+  "final_metrics": {
+    "sag_ratio": 0.0,
+    "volume_ratio": 0.4703090825748399,
+    "shape_deviation": 0.1818609770769179,
+    "kinetic_energy": 2.615776578563347,
+    "com_z": 0.018373903615236883,
+    "mean_radius": 0.012694038023934031,
+    "radius_cv": 0.2602239915496844,
+    "asphericity": 0.09203844699469546,
+    "floor_contact_ratio": 0.0,
+    "target_radius": 0.018163837545393025,
+    "target_volume": 2.5102179815384243e-05,
+    "hull_volume": 1.1805783159602027e-05
+  },
+  "near_sphere_score": 3.147208899437183,
+  "surface_cell_ratio": 0.7333333333333333,
+  "num_edges": 570,
+  "current_volume": 1.1805783159602027e-05,
+  "pressure_delta_ratio": 0.15,
+  "tissue_config": {
+    "tension_k": 18.0,
+    "pressure_k": 900.0,
+    "radial_bands": 4,
+    "local_pressure_k": 90.0,
+    "shell_curvature_k": 55.0,
+    "shell_radial_k": 65.0,
+    "bulk_radial_k": 14.0,
+    "band_interface_k": 24.0,
+    "inner_stiffness_scale": 0.85,
+    "outer_stiffness_scale": 1.35,
+    "inner_damping_scale": 1.55,
+    "outer_damping_scale": 0.9,
+    "inner_shear_scale": 0.8,
+    "outer_shear_scale": 1.45,
+    "band_damping_c": 5.0
+  },
+  "tissue_reference": {
+    "effective_radial_bands": 3,
+    "radial_band_counts": [
+      10,
+      23,
+      27
+    ],
+    "radial_band_mean_rest_radius": [
+      0.007214834200433925,
+      0.011491976114186134,
+      0.015577199871094991
+    ],
+    "radial_band_bounds": [
+      0.004493307638406592,
+      0.008986615276813183,
+      0.013479922915219775,
+      0.017973230553626367
+    ]
+  },
+  "material_profile": {
+    "stiffness_scale_by_band": [
+      0.85,
+      1.1,
+      1.35
+    ],
+    "damping_scale_by_band": [
+      1.55,
+      1.225,
+      0.9
+    ],
+    "shear_scale_by_band": [
+      0.8,
+      1.125,
+      1.45
+    ]
+  },
+  "local_proxy_diagnostics": {
+    "proxy_model": "volume_density_proxy",
+    "mean_local_volume_ratio": 1.0145419907072175,
+    "std_local_volume_ratio": 0.01144763385549409,
+    "min_local_volume_ratio": 0.9874458891084598,
+    "max_local_volume_ratio": 1.0348761787372733,
+    "mean_local_density_ratio": 0.985792671068338,
+    "std_local_density_ratio": 0.011187834772936198,
+    "min_local_density_ratio": 0.9662991771828894,
+    "max_local_density_ratio": 1.0127137203466157
+  }
+}

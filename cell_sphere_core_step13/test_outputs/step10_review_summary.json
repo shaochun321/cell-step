@@ -1,0 +1,45 @@
+{
+  "step": "step10",
+  "goal": "move from early static-load calibration to a truer static equilibrium pass by damping floor slip, volumetric overshoot, and radial oscillation.",
+  "tests": {
+    "pytest_all": "12 passed",
+    "log": "test_outputs/pytest_all_step10.txt"
+  },
+  "benchmarks": {
+    "N300": {
+      "step9": {
+        "near_sphere_score": 9.472413819294923,
+        "volume_ratio": 1.1371345508496593,
+        "kinetic_energy": 59.516443423719096
+      },
+      "step10": {
+        "near_sphere_score": 11.840125982942745,
+        "volume_ratio": 0.9446725895411892,
+        "kinetic_energy": 102.99726493694487
+      },
+      "reading": "Step 10 is not yet better at small N under the short 0.2 s benchmark. It is more conservative and more large-N-oriented."
+    },
+    "N3150": {
+      "step9": {
+        "near_sphere_score": 49.7171883697013,
+        "volume_ratio": 0.993902079563361,
+        "kinetic_energy": 867.4905022483433
+      },
+      "step10": {
+        "near_sphere_score": 35.207220509938836,
+        "volume_ratio": 0.9857028438960959,
+        "kinetic_energy": 579.4658673103881,
+        "tail_kinetic_mean": 676.3966967584798,
+        "tail_score_std": 3.7381567516153407,
+        "quasi_static": false
+      },
+      "improvement_vs_step9": {
+        "near_sphere_score_drop": 14.509967859762462,
+        "kinetic_energy_drop": 288.02463493795517,
+        "volume_ratio_delta": -0.008199235667265103
+      }
+    }
+  },
+  "status": "step10 is a valid improvement for large-N settling, but not a full multi-scale optimum and not yet quasi-static.",
+  "next_step": "step11 should target true settle-to-rest control: longer settle windows, explicit tail-energy suppression, contact-aware damping schedules, and diagnostic-driven stop conditions."
+}

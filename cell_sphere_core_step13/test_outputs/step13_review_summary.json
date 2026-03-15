@@ -1,0 +1,37 @@
+{
+  "step12": {
+    "N300": {
+      "near_sphere_score": 11.524304974964732,
+      "kinetic_energy": 94.2812819811646
+    },
+    "N3150": {
+      "near_sphere_score": 31.482770956182645,
+      "kinetic_energy": 504.2433264115159
+    }
+  },
+  "step13": {
+    "default": {
+      "N300": {
+        "near_sphere_score": 11.67283899771758,
+        "kinetic_energy": 97.36165522543294,
+        "gate_mean": 0.9968231919379779
+      },
+      "N3150": {
+        "near_sphere_score": 31.363794572803236,
+        "kinetic_energy": 501.8028554235716,
+        "volume_ratio": 0.9848534867880777,
+        "gate_mean": 0.9942979489642229,
+        "sensor_samples": 21,
+        "global_accel_norm": 1.397073884965541,
+        "elapsed_seconds": 26.86,
+        "maxrss_kb": 532700
+      }
+    },
+    "gating_off": {
+      "N3150": {
+        "near_sphere_score": 32.1342664698234,
+        "kinetic_energy": 517.237810722025
+      }
+    }
+  }
+}

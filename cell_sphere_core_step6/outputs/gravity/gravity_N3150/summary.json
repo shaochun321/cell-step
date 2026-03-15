@@ -1,0 +1,13 @@
+{
+  "experiment": "gravity",
+  "num_cells": 3150,
+  "final_metrics": {
+    "sag_ratio": 0.9708351545657758,
+    "volume_ratio": 0.11952168880339992,
+    "shape_deviation": 0.32161407992470764,
+    "kinetic_energy": 0.04399743976594815,
+    "com_z": 0.0023331876347379315
+  },
+  "surface_cell_ratio": 0.2346031746031746,
+  "num_edges": 27705
+}

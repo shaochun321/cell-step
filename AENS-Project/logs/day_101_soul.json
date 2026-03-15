@@ -1,0 +1,17 @@
+{
+    "symbols": {},
+    "grammar": [
+        "[SYM_STRUCT_72d1] ==(导致)==> [REL_死亡 (-10)]"
+    ],
+    "q_table": {
+        "SYM_STRUCT_b023": 0.0,
+        "SYM_STRUCT_b67e": 0.0,
+        "SYM_STRUCT_72d1": -7.5
+    },
+    "topological_map": {
+        "SYM_STRUCT_b023": 4,
+        "SYM_STRUCT_b67e": 9,
+        "SYM_STRUCT_72d1": 2
+    },
+    "immutable_rom": {}
+}

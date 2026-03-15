@@ -1,0 +1,102 @@
+{
+  "step": "step9",
+  "goal": "static-load equilibrium calibration under gravity",
+  "tests": {
+    "targeted_tests_passed": 5,
+    "passed": [
+      "tests/test_gravity.py",
+      "tests/test_tissue.py",
+      "tests/test_batch.py",
+      "tests/test_calibration.py",
+      "tests/test_static_settle.py"
+    ]
+  },
+  "benchmarks": {
+    "N300": {
+      "elapsed": "0:04.20",
+      "rss_kb": 513744,
+      "near_sphere_score": 9.472413819294923,
+      "final_metrics": {
+        "sag_ratio": 0.8265996146409613,
+        "volume_ratio": 1.1371345508496593,
+        "shape_deviation": 0.47320815583179093,
+        "kinetic_energy": 59.516443423719096,
+        "com_z": 0.005385768336506646,
+        "mean_radius": 0.04340148168807032,
+        "radius_cv": 0.33864547382088306,
+        "asphericity": 0.5508934984565422,
+        "floor_contact_ratio": 0.32666666666666666,
+        "target_radius": 0.031059725301965168,
+        "target_volume": 0.00012551089907692118,
+        "hull_volume": 0.0001427227798485717
+      },
+      "equilibrium_diagnostics": {
+        "window": 8,
+        "tail_kinetic_mean": 96.03103894639028,
+        "tail_kinetic_max": 239.31437522998323,
+        "tail_score_mean": 11.819333311131508,
+        "tail_score_std": 3.305004720498712,
+        "tail_volume_ratio_mean": 0.9912108820364351,
+        "tail_shape_mean": 0.5084593652917226,
+        "tail_floor_contact_mean": 0.55375,
+        "is_quasi_static": false
+      }
+    },
+    "N3150_previous": {
+      "elapsed": null,
+      "rss_kb": null,
+      "near_sphere_score": 70.90619232278624,
+      "final_metrics": {
+        "sag_ratio": 0.9181420575194386,
+        "volume_ratio": 0.9566537445738054,
+        "shape_deviation": 0.4800012959916149,
+        "kinetic_energy": 1286.8313769920965,
+        "com_z": 0.00556743131397347,
+        "mean_radius": 0.08935656816334302,
+        "radius_cv": 0.36535072419675746,
+        "asphericity": 0.5071962767482535,
+        "floor_contact_ratio": 0.39301587301587304,
+        "target_radius": 0.0680133307198083,
+        "target_volume": 0.001317864440307672,
+        "hull_volume": 0.0012607399516609966
+      }
+    },
+    "N3150_step9": {
+      "elapsed": "0:13.69",
+      "rss_kb": 517956,
+      "near_sphere_score": 49.7171883697013,
+      "final_metrics": {
+        "sag_ratio": 0.9261470161273627,
+        "volume_ratio": 0.993902079563361,
+        "shape_deviation": 0.4186699799342565,
+        "kinetic_energy": 867.4905022483433,
+        "com_z": 0.005022987416774349,
+        "mean_radius": 0.07599518337997914,
+        "radius_cv": 0.37469663919813423,
+        "asphericity": 0.5027011028269993,
+        "floor_contact_ratio": 0.4473015873015873,
+        "target_radius": 0.0680133307198083,
+        "target_volume": 0.001317864440307672,
+        "hull_volume": 0.0013098282078044
+      },
+      "equilibrium_diagnostics": {
+        "window": 8,
+        "tail_kinetic_mean": 998.0944488165738,
+        "tail_kinetic_max": 1060.7895289522194,
+        "tail_score_mean": 55.579854306311745,
+        "tail_score_std": 2.978442395680168,
+        "tail_volume_ratio_mean": 0.9880691977337175,
+        "tail_shape_mean": 0.3273526661297741,
+        "tail_floor_contact_mean": 0.5441269841269841,
+        "is_quasi_static": false
+      }
+    },
+    "N3150_delta": {
+      "near_sphere_score_improvement": 21.189003953084942,
+      "volume_ratio_improvement": 0.0372483349895556,
+      "kinetic_energy_reduction": 419.34087474375315
+    }
+  },
+  "status": "3150 is now more stable and better volume-preserved, but not quasi-static yet under 0.2 s gravity settle.",
+  "next_step": "continue with Step 10 focused on true static equilibrium, tail kinetic energy suppression, and stronger shell/bulk constitutive separation."
+}

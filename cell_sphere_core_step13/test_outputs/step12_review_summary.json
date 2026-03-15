@@ -1,0 +1,36 @@
+{
+  "step11": {
+    "N300": {
+      "near_sphere_score": 11.449,
+      "kinetic_energy": 91.152
+    },
+    "N3150": {
+      "near_sphere_score": 32.227,
+      "kinetic_energy": 518.88
+    }
+  },
+  "step12": {
+    "homeostasis_on": {
+      "N300": {
+        "near_sphere_score": 11.524304974964732,
+        "kinetic_energy": 94.2812819811646,
+        "volume_ratio": 0.9436080303346762
+      },
+      "N3150": {
+        "near_sphere_score": 31.482770956182645,
+        "kinetic_energy": 504.2433264115159,
+        "volume_ratio": 0.9848970497403855
+      }
+    },
+    "homeostasis_off": {
+      "N300": {
+        "near_sphere_score": 11.449325275966725,
+        "kinetic_energy": 91.15174371465183
+      },
+      "N3150": {
+        "near_sphere_score": 32.22706179033101,
+        "kinetic_energy": 518.879564249371
+      }
+    }
+  }
+}

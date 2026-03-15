@@ -1,0 +1,81 @@
+{
+    "symbols": {
+        "SYM_9250": [
+            1.0172955989837646,
+            0.0,
+            0.0
+        ],
+        "SYM_690c": [
+            0.0,
+            0.9933619499206543,
+            0.0
+        ],
+        "SYM_78bf": [
+            0.0,
+            0.0,
+            0.9806949496269226
+        ]
+    },
+    "grammar": [
+        "[SYM_STRUCT_a0c0] ==(导致)==> [REL_希望 (ENERGY)]",
+        "[SYM_STRUCT_1e30] ==(导致)==> [REL_死亡 (FATAL)]",
+        "[SYM_STRUCT_5106] ==(导致)==> [REL_死亡 (FATAL)]",
+        "[SYM_STRUCT_343e] ==(导致)==> [REL_死亡 (FATAL)]"
+    ],
+    "q_table": {
+        "SYM_STRUCT_a66a": -0.015,
+        "SYM_STRUCT_d842": -0.0415965,
+        "SYM_STRUCT_5106": -0.7599,
+        "SYM_STRUCT_fa64": -0.025500000000000002,
+        "SYM_STRUCT_e7f1": -0.032850000000000004,
+        "SYM_STRUCT_13d1": -0.037995,
+        "SYM_STRUCT_4894": -0.032850000000000004,
+        "SYM_STRUCT_343e": -0.3,
+        "SYM_STRUCT_c775": -0.015,
+        "SYM_STRUCT_f2fd": -0.0415965,
+        "SYM_STRUCT_2776": -0.0415965,
+        "SYM_STRUCT_c7e7": -0.032850000000000004,
+        "SYM_STRUCT_bfda": -0.015,
+        "SYM_STRUCT_198f": -0.015,
+        "SYM_STRUCT_2081": -0.0415965,
+        "SYM_STRUCT_0de5": -0.015,
+        "SYM_STRUCT_fd1b": -0.037995,
+        "SYM_STRUCT_6b65": -0.015,
+        "SYM_STRUCT_c404": -0.032850000000000004,
+        "SYM_STRUCT_1e30": -0.3,
+        "SYM_STRUCT_82a0": -0.032850000000000004,
+        "SYM_STRUCT_5ede": -0.015,
+        "SYM_STRUCT_a0c0": 3.0,
+        "SYM_STRUCT_8b19": -0.015,
+        "SYM_STRUCT_2d37": -0.015,
+        "SYM_STRUCT_0293": -0.015
+    },
+    "topological_map": {
+        "SYM_STRUCT_a66a": 1,
+        "SYM_STRUCT_d842": 5,
+        "SYM_STRUCT_5106": 4,
+        "SYM_STRUCT_fa64": 2,
+        "SYM_STRUCT_e7f1": 3,
+        "SYM_STRUCT_13d1": 4,
+        "SYM_STRUCT_4894": 3,
+        "SYM_STRUCT_343e": 1,
+        "SYM_STRUCT_c775": 1,
+        "SYM_STRUCT_f2fd": 5,
+        "SYM_STRUCT_2776": 5,
+        "SYM_STRUCT_c7e7": 3,
+        "SYM_STRUCT_bfda": 1,
+        "SYM_STRUCT_198f": 1,
+        "SYM_STRUCT_2081": 5,
+        "SYM_STRUCT_0de5": 1,
+        "SYM_STRUCT_fd1b": 4,
+        "SYM_STRUCT_6b65": 1,
+        "SYM_STRUCT_c404": 3,
+        "SYM_STRUCT_1e30": 1,
+        "SYM_STRUCT_82a0": 3,
+        "SYM_STRUCT_5ede": 1,
+        "SYM_STRUCT_a0c0": 1,
+        "SYM_STRUCT_8b19": 1,
+        "SYM_STRUCT_2d37": 1,
+        "SYM_STRUCT_0293": 1
+    }
+}

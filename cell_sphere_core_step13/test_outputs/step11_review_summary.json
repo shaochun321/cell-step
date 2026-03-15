@@ -1,0 +1,59 @@
+{
+  "step": "step11",
+  "goal": "add a settle-to-rest controller pass that activates later and targets residual sliding, radial ringing, and contact-heavy settling without over-freezing the aggregate.",
+  "tests": {
+    "targeted_logs": [
+      "tests__test_build.py.txt",
+      "tests__test_reference.py.txt",
+      "tests__test_radial_bands.py.txt",
+      "tests__test_material_profiles.py.txt",
+      "tests__test_local_volume_proxy.py.txt",
+      "tests__test_gravity.py.txt",
+      "tests__test_tissue.py.txt",
+      "tests__test_batch.py.txt",
+      "tests__test_calibration.txt",
+      "tests__test_static_settle.py.txt",
+      "tests__test_step10_settling.py.txt",
+      "tests__test_step11_settle_controller.py.txt"
+    ],
+    "summary": "12 files passed / 15 tests passed",
+    "log": "test_outputs/pytest_all_step11.txt"
+  },
+  "benchmarks": {
+    "N300": {
+      "step10": {
+        "near_sphere_score": 11.840125982942745,
+        "volume_ratio": 0.9446725895411892,
+        "kinetic_energy": 102.99726493694487
+      },
+      "step11": {
+        "near_sphere_score": 11.449325275966725,
+        "volume_ratio": 0.9478769303589555,
+        "kinetic_energy": 91.15174371465183,
+        "tail_kinetic_mean": 98.36912116225085,
+        "quasi_static": false
+      }
+    },
+    "N3150": {
+      "step10": {
+        "near_sphere_score": 35.207220509938836,
+        "volume_ratio": 0.9857028438960959,
+        "kinetic_energy": 579.4658673103881,
+        "tail_kinetic_mean": 676.3966967584798,
+        "tail_score_std": 3.7381567516153407,
+        "quasi_static": false
+      },
+      "step11": {
+        "near_sphere_score": 32.22706179033101,
+        "volume_ratio": 0.9847913926781163,
+        "kinetic_energy": 518.879564249371,
+        "tail_kinetic_mean": 640.5506320771676,
+        "tail_score_std": 4.789160583197594,
+        "quasi_static": false
+      },
+      "elapsed_rss": "ELAPSED=14.28 RSS=531388"
+    }
+  },
+  "status": "step11 improves both N=300 and N=3150 under the short benchmark, with a much larger win at N=3150, but the system still does not reach quasi-static equilibrium by 0.2 s.",
+  "next_step": "step12 should separate settle scheduling from constitutive support more cleanly: extend settle window, add contact-state-aware stop conditions, and build a two-stage gravity settle workflow."
+}

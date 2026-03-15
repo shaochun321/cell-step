@@ -1,0 +1,42 @@
+[
+  {
+    "num_cells": 40,
+    "target_radius": 0.015867573644299072,
+    "target_volume": 1.6734786543589492e-05,
+    "radial_bands": 4,
+    "outer_stiffness_scale": 1.35,
+    "inner_damping_scale": 1.55,
+    "outer_shear_scale": 1.45,
+    "band_damping_c": 5.0,
+    "sag_ratio": 0.0,
+    "volume_ratio": 0.39124225804456764,
+    "shape_deviation": 0.19773154717199315,
+    "radius_cv": 0.2877228846561374,
+    "asphericity": 0.1329650090920072,
+    "near_sphere_score": 3.5634406735893585,
+    "mean_local_volume_ratio": 1.0119158466528075,
+    "mean_local_density_ratio": 0.9883878826223345,
+    "tissue_enabled": true,
+    "foam_tissue_enabled": true
+  },
+  {
+    "num_cells": 60,
+    "target_radius": 0.018163837545393025,
+    "target_volume": 2.5102179815384243e-05,
+    "radial_bands": 3,
+    "outer_stiffness_scale": 1.35,
+    "inner_damping_scale": 1.55,
+    "outer_shear_scale": 1.45,
+    "band_damping_c": 5.0,
+    "sag_ratio": 0.0,
+    "volume_ratio": 0.4703090825748399,
+    "shape_deviation": 0.1818609770769179,
+    "radius_cv": 0.2602239915496844,
+    "asphericity": 0.09203844699469546,
+    "near_sphere_score": 3.147208899437183,
+    "mean_local_volume_ratio": 1.0145419907072175,
+    "mean_local_density_ratio": 0.985792671068338,
+    "tissue_enabled": true,
+    "foam_tissue_enabled": true
+  }
+]

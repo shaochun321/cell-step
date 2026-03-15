@@ -1,0 +1,27 @@
+{
+    "symbols": {
+        "SYM_9250": [
+            1.0172955989837646,
+            0.0,
+            0.0
+        ],
+        "SYM_690c": [
+            0.0,
+            0.9933619499206543,
+            0.0
+        ]
+    },
+    "grammar": [
+        "[SYM_STRUCT_5106] ==(导致)==> [REL_死亡 (FATAL)]"
+    ],
+    "q_table": {
+        "SYM_STRUCT_a66a": -0.015,
+        "SYM_STRUCT_d842": -0.015,
+        "SYM_STRUCT_5106": -0.3
+    },
+    "topological_map": {
+        "SYM_STRUCT_a66a": 1,
+        "SYM_STRUCT_d842": 1,
+        "SYM_STRUCT_5106": 1
+    }
+}

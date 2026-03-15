@@ -1,0 +1,46 @@
+{
+    "symbols": {
+        "SYM_9250": [
+            1.0172955989837646,
+            0.0,
+            0.0
+        ],
+        "SYM_690c": [
+            0.0,
+            0.9933619499206543,
+            0.0
+        ]
+    },
+    "grammar": [
+        "[SYM_STRUCT_5106] ==(导致)==> [REL_死亡 (FATAL)]",
+        "[SYM_STRUCT_343e] ==(导致)==> [REL_死亡 (FATAL)]"
+    ],
+    "q_table": {
+        "SYM_STRUCT_a66a": -0.015,
+        "SYM_STRUCT_d842": -0.015,
+        "SYM_STRUCT_5106": -0.51,
+        "SYM_STRUCT_fa64": -0.015,
+        "SYM_STRUCT_e7f1": -0.015,
+        "SYM_STRUCT_13d1": -0.015,
+        "SYM_STRUCT_4894": -0.015,
+        "SYM_STRUCT_343e": -0.3,
+        "SYM_STRUCT_c775": -0.015,
+        "SYM_STRUCT_f2fd": -0.015,
+        "SYM_STRUCT_2776": -0.015,
+        "SYM_STRUCT_c7e7": -0.015
+    },
+    "topological_map": {
+        "SYM_STRUCT_a66a": 1,
+        "SYM_STRUCT_d842": 1,
+        "SYM_STRUCT_5106": 2,
+        "SYM_STRUCT_fa64": 1,
+        "SYM_STRUCT_e7f1": 1,
+        "SYM_STRUCT_13d1": 1,
+        "SYM_STRUCT_4894": 1,
+        "SYM_STRUCT_343e": 1,
+        "SYM_STRUCT_c775": 1,
+        "SYM_STRUCT_f2fd": 1,
+        "SYM_STRUCT_2776": 1,
+        "SYM_STRUCT_c7e7": 1
+    }
+}

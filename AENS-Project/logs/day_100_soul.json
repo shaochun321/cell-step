@@ -1,0 +1,11 @@
+{
+    "symbols": {},
+    "grammar": [],
+    "q_table": {},
+    "topological_map": {},
+    "immutable_rom": {
+        "SYM_STRUCT_8620": 999.0,
+        "SYM_STRUCT_02f8": 999.0,
+        "SYM_STRUCT_c54e": 999.0
+    }
+}

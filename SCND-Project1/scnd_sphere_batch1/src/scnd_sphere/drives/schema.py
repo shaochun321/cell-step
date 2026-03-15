@@ -1,0 +1,16 @@
+REQUIRED_COLUMNS = [
+    "t_data",
+    "a_origin_world_x",
+    "a_origin_world_y",
+    "a_origin_world_z",
+    "omega_body_x",
+    "omega_body_y",
+    "omega_body_z",
+    "alpha_body_x",
+    "alpha_body_y",
+    "alpha_body_z",
+    "q_wb_w",
+    "q_wb_x",
+    "q_wb_y",
+    "q_wb_z",
+]

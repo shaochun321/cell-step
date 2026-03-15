@@ -1,0 +1,4 @@
+Step 11 synthetic aggregate pytest summary
+overall: PASS
+total files: 12
+total tests: 15

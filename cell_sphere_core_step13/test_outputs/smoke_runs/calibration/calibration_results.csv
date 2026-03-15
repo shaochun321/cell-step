@@ -1,0 +1,2 @@
+tension_k,pressure_k,radial_bands,local_pressure_k,shell_curvature_k,band_interface_k,outer_stiffness_scale,inner_damping_scale,outer_shear_scale,band_damping_c,mean_score,max_score
+14.0,700.0,3,70.0,40.0,16.0,1.4,1.6,1.5,4.0,3.3374543183210315,3.535122581318328
